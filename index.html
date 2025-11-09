@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="assets/img/favicon.ico">
+		<title>Письмо</title>
+		<script type="module" crossorigin="" src="./js/app.min.js?v=1756980162828"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/style.min.css?v=1756980162828">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="" class="header__logo">
+						<img src="./assets/img/logo.svg" alt="Image">
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="index.html" class="menu__link active">Написать письмо</a>
+								</li>
+								<li class="menu__item">
+									<a href="about.html" class="menu__link">О проекте</a>
+								</li>
+								<li class="menu__item">
+									<a href="personal.html" class="menu__link">Личный кабинет</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page">
+				<section class="form">
+					<div class="form__container">
+						<form action="#">
+							<div class="form__inputs">
+								<div class="form__input">
+									<label for="name">От кого</label>
+									<input id="name" autocomplete="off" type="text" name="" placeholder="Имя">
+								</div>
+								<div class="form__input">
+									<label for="name_to">Кому</label>
+									<input id="name_to" autocomplete="off" type="text" name="" placeholder="Имя">
+								</div>
+							</div>
+							<div class="form__inputs">
+								<div class="form__input">
+									<label for="email">E-mail отправителя</label>
+									<input id="email" autocomplete="off" type="text" name="" placeholder="E-mail">
+								</div>
+								<div class="form__input">
+									<label for="date">Дата отправки письма</label>
+									<input id="date" autocomplete="off" type="date" name="" placeholder="Дата">
+								</div>
+							</div>
+							<img class="form__decore" src="./assets/img/form/decore-line.svg" alt="decore">
+							<div class="form__inputs">
+								<div class="form__input">
+									<label for="message">Текст письма</label>
+									<textarea id="message" autocomplete="off" name="" placeholder="Напишите ваше письмо"></textarea>
+								</div>
+							</div>
+							<button type="submit">Отправить письмо</button>
+						</form>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__content">
+						<div class="footer__name">© Письмо в будущее.</div>
+						<div class="footer__year">2025</div>
+					</div>
+					<div class="footer__rights">All Rights Reserved</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
